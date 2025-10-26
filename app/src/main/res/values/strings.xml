@@ -1,0 +1,59 @@
+<!--<resources>-->
+<!--    <string name="app_name">SSD Detection</string>-->
+<!--    <string name="CHOOSE_PRE_INSTALLED_MODEL_KEY">CHOOSE_INSTALLED_MODEL_KEY</string>-->
+<!--    <string name="MODEL_DIR_KEY">MODEL_DIR_KEY</string>-->
+<!--    <string name="LABEL_PATH_KEY">LABEL_PATH_KEY</string>-->
+<!--    <string name="CPU_THREAD_NUM_KEY">CPU_THREAD_NUM_KEY</string>-->
+<!--    <string name="CPU_POWER_MODE_KEY">CPU_POWER_MODE_KEY</string>-->
+<!--    <string name="INPUT_WIDTH_KEY">INPUT_WIDTH_KEY</string>-->
+<!--    <string name="INPUT_HEIGHT_KEY">INPUT_HEIGHT_KEY</string>-->
+<!--    <string name="INPUT_MEAN_KEY">INPUT_MEAN_KEY</string>-->
+<!--    <string name="INPUT_STD_KEY">INPUT_STD_KEY</string>-->
+<!--    <string name="SCORE_THRESHOLD_KEY">SCORE_THRESHOLD_KEY</string>-->
+<!--    <string name="MODEL_DIR_DEFAULT">models/ssd_mobilenet_v1_pascalvoc_for_cpu</string>-->
+<!--    <string name="LABEL_PATH_DEFAULT">labels/pascalvoc_label_list</string>-->
+<!--    <string name="CPU_THREAD_NUM_DEFAULT">1</string>-->
+<!--    <string name="CPU_POWER_MODE_DEFAULT">LITE_POWER_HIGH</string>-->
+<!--    <string name="INPUT_WIDTH_DEFAULT">300</string>-->
+<!--    <string name="INPUT_HEIGHT_DEFAULT">300</string>-->
+<!--    <string name="INPUT_MEAN_DEFAULT">0.5,0.5,0.5</string>-->
+<!--    <string name="INPUT_STD_DEFAULT">0.5,0.5,0.5</string>-->
+<!--    <string name="SCORE_THRESHOLD_DEFAULT">0.5</string>-->
+<!--</resources>-->
+
+<resources>
+    <!-- App基础名称（改为"PP-YOLOE+ Detection"） -->
+    <string name="app_name">PP-YOLOE+ Detection</string>
+
+    <!-- 配置项Key（保持原有Key名，避免与代码中引用冲突） -->
+    <string name="CHOOSE_PRE_INSTALLED_MODEL_KEY">CHOOSE_INSTALLED_MODEL_KEY</string>
+    <string name="MODEL_DIR_KEY">MODEL_DIR_KEY</string>
+    <string name="LABEL_PATH_KEY">LABEL_PATH_KEY</string>
+    <string name="CPU_THREAD_NUM_KEY">CPU_THREAD_NUM_KEY</string>
+    <string name="CPU_POWER_MODE_KEY">CPU_POWER_MODE_KEY</string>
+    <string name="INPUT_WIDTH_KEY">INPUT_WIDTH_KEY</string>
+    <string name="INPUT_HEIGHT_KEY">INPUT_HEIGHT_KEY</string>
+    <string name="INPUT_MEAN_KEY">INPUT_MEAN_KEY</string>
+    <string name="INPUT_STD_KEY">INPUT_STD_KEY</string>
+    <string name="SCORE_THRESHOLD_KEY">SCORE_THRESHOLD_KEY</string>
+
+    <!-- PP-YOLOE+ 核心配置（关键修改） - -->
+    <!-- 1. 模型目录：对应 assets/models/pp_yolo_plus_for_cpu（模型文件所在目录） -->
+    <string name="MODEL_DIR_DEFAULT">models/pp_yolo_plus_for_cpu</string>
+    <!-- 2. 标签路径：对应 assets/labels/coco_labels.txt（COCO 80类标签文件） -->
+    <string name="LABEL_PATH_DEFAULT">labels/coco_labels.txt</string>
+    <!-- 3. CPU线程数：可以从1改为4（PP-YOLOE+ 性能优化，平衡速度与功耗） -->
+    <string name="CPU_THREAD_NUM_DEFAULT">1</string>
+    <!-- 4. CPU功耗模式：保持LITE_POWER_HIGH（性能优先，适合实时检测） -->
+    <string name="CPU_POWER_MODE_DEFAULT">LITE_POWER_HIGH</string>
+    <!-- 5. 输入尺寸：从300x300改为640x640（PP-YOLOE+ 标准输入，必须与模型匹配） -->
+    <string name="INPUT_WIDTH_DEFAULT">640</string>
+    <string name="INPUT_HEIGHT_DEFAULT">640</string>
+    <!-- 6. 归一化均值：从[0.5,0.5,0.5]改为COCO标准值（与PP-YOLOE+训练参数一致） -->
+    <string name="INPUT_MEAN_DEFAULT">0.485,0.456,0.406</string>
+    <!-- 7. 归一化标准差：从[0.5,0.5,0.5]改为COCO标准值 -->
+    <string name="INPUT_STD_DEFAULT">0.229,0.224,0.225</string>
+    <!-- 8. 置信度阈值：保持0.5（可根据需求调整，过滤低置信度检测框） -->
+    <string name="SCORE_THRESHOLD_DEFAULT">0.5</string>
+    <!-- 结束- -->
+</resources>
